@@ -1,1 +1,0 @@
-* Keep `.github/workflows/ci.yml` updated to run tests using the two most recent versions of NodeJS.
