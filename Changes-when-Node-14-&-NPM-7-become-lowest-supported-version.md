@@ -1,2 +1,2 @@
 1. In [project-ts/tsconfig.json](https://github.com/o1-labs/snapp-cli/blob/main/templates/project-ts/tsconfig.json), can set target to `ES2021`. We had to lower this to ES2019 to prevent a warning when running `npm run test` on Node 12. See https://github.com/o1-labs/snapp-cli/pull/56 for more info.
-2. 
+2. [This commit](https://github.com/o1-labs/snapp-cli/commit/5fec85ea58ced629cd6aaf24d0888142c539c7b6?branch=5fec85ea58ced629cd6aaf24d0888142c539c7b6&diff=split) can be reverted b/c in NPM 7, `npm cache add <pkg>` can accept multiple packages, but NPM 6 cannot. 
