@@ -1,1 +1,1 @@
-* Do not write a Merkel root directly. Use the built in events. If written directly, a user of the application could write any arbitrary root; using built-in events, as designed, prevents this.
+* Do not write a Merkel root directly. Use the built in events. If written directly, a user of the application could write any arbitrary root; using built-in events, as designed, prevents this b/c only state updates that the author intends will be possible.
