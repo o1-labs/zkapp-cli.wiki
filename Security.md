@@ -1,1 +1,1 @@
-* Do not write a Merkel root directly. Use the built in events. If written directly, a user of the application could write any arbitrary root; using built-in events, as designed, prevents this b/c only state updates that the author intends will be possible.
+* Do not write a Merkel root directly. Use the built in events. If written directly, a user of the application could write any arbitrary root; using built-in events, as designed, prevents this b/c using events ensures state can only be updated as the SNAPP author intended.
